@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [1.4.4] for 26.3 - 2026-12-16
+
+- Fixed version for fabric (sorry).
+- Bumped to 1.4.4 for 26.3.
+
+---
+
 ## [1.4.3] for 26.3 - 2026-12-15
 
 - Removed `Fabric-API` as dependecy (not using at all).
